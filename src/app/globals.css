@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-display), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #1c1e21;
+  --color-paper: #ffffff;
+  --color-mist: #f0f2f5;
+  --color-brand-50: #e7f0fd;
+  --color-brand-100: #d0e2fc;
+  --color-brand-500: #1877f2;
+  --color-brand-600: #166fe5;
+  --color-brand-700: #0b5bc4;
+  --color-danger: #d93025;
+  --color-sun: #f7b928;
+  --color-leaf: #1f9d6b;
+  --color-sky: #3b6cf6;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html, body {
+  @apply bg-paper text-ink antialiased;
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+
+/* Tap targets & focus */
+:focus-visible { @apply outline-2 outline-offset-2 outline-brand-500; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 180ms; }
+
+@keyframes step-in { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes step-back { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
+@keyframes pop { 0% { transform: scale(0); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
+@keyframes twinkle { 0%, 100% { opacity: .9; } 50% { opacity: .25; } }
+@keyframes confetti { 0% { transform: translate3d(0, 0, 0) rotate(0); opacity: 1; } 100% { transform: translate3d(var(--drift, 0px), 640px, 0) rotate(540deg); opacity: .2; } }
+@theme {
+  --animate-pop: pop 420ms var(--ease-out-soft) both;
+  --animate-twinkle: twinkle 3s ease-in-out infinite;
+  --animate-confetti: confetti 1.8s cubic-bezier(.2,.6,.4,1) both;
+  --animate-step-in: step-in 220ms var(--ease-out-soft) both;
+  --animate-step-back: step-back 220ms var(--ease-out-soft) both;
+}

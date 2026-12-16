@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.next-*/
+out/
+.env
+.env.*
+!.env.example
+storage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+.DS_Store
+
+# Internal notes kept on the server only (infrastructure, IPs, internal tools)
+CLAUDE.md
+docs/

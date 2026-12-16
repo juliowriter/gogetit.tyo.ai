@@ -1,0 +1,1 @@
+ALTER TABLE `users` ADD `wa_last_inbound_at` datetime;

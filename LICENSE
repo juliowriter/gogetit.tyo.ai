@@ -1,0 +1,64 @@
+GoGetIt Source-Available License
+
+Copyright (c) 2026 Tayon, Inc. All rights reserved.
+
+This repository ("the Software") is made public so that people can read it.
+It is source-available. It is not open source, and no open source license
+applies to it.
+
+1. What you may do
+
+   You may view and read the Software, and study it, for the purpose of
+   evaluating the author's work or learning from it. You may quote short
+   excerpts in reviews, articles, or discussions, with attribution to
+   Tayon, Inc. and a link to this repository.
+
+   You may fork this repository on GitHub only as GitHub's Terms of Service
+   require. Forking does not grant any of the rights reserved in section 2.
+
+2. What you may not do without prior written permission from Tayon, Inc.
+
+   a. Use, run, deploy, or host the Software, or any part of it, for any
+      purpose, commercial or non-commercial, including as a hosted service.
+   b. Copy, modify, merge, or create derivative works of the Software,
+      except for the short excerpts allowed in section 1.
+   c. Distribute, publish, sublicense, sell, or otherwise make the Software
+      or derivative works available to anyone.
+   d. Use the Software, or any part of it, to train, fine-tune, or evaluate
+      machine-learning models, or to build datasets.
+   e. Remove or alter this license or any copyright notice.
+
+3. Trademarks
+
+   This license grants no rights in the names "GoGetIt", "Tayon", or
+   "tyo.ai", or in their logos, icons, or other brand assets, all of which
+   are reserved.
+
+4. Third-party components
+
+   Third-party packages the Software depends on are governed by their own
+   licenses. This license covers only the code and assets authored by
+   Tayon, Inc. in this repository.
+
+5. Contributions
+
+   Unsolicited contributions are not accepted. If Tayon, Inc. accepts a
+   contribution by prior agreement, the contributor assigns to Tayon, Inc.
+   all rights in it, unless the agreement says otherwise.
+
+6. Termination
+
+   Any use that breaks these terms ends your permission under section 1
+   immediately.
+
+7. No warranty and no liability
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   TAYON, INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+   IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+For permissions, licensing, or other questions: hello@tyo.ai
